@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Surprise ❤️</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- ================================================= -->
+    <!-- PAGE 1 : INTRO -->
+    <!-- ================================================= -->
+
+    <section class="page intro" id="introPage">
+
+        <p class="small-text">Heyy Babeee ❤️</p>
+
+        <h1>IT'S YOUR BIRTHDAYYYY 🎂</h1>
+
+        <p class="message">
+            So I made something special just for YOUUU ❤️
+        </p>
+
+        <div class="buttons">
+
+            <button type="button" class="yes-btn" id="yesBtn">
+                YES ❤️
+            </button>
+
+            <button type="button" class="no-btn" id="noBtn">
+                NO 😭
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================================= -->
+    <!-- PASSWORD -->
+    <!-- ================================================= -->
+
+    <section class="page password-section" id="passwordPage">
+
+        <div class="password-card">
+
+            <div class="password-icon">🔐</div>
+
+            <h2>Waittt... 👀❤️</h2>
+
+            <p>
+                Enter the secret 6-digit password 💕
+            </p>
+
+            <input
+                type="password"
+                id="passwordInput"
+                maxlength="6"
+                inputmode="numeric"
+                autocomplete="off"
+                placeholder="••••••"
+            >
+
+            <button type="button" class="password-btn" id="passwordBtn">
+                UNLOCK ❤️
+            </button>
+
+            <p class="password-error" id="passwordError"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================================= -->
+    <!-- DARK ROOM -->
+    <!-- ================================================= -->
+
+    <section class="page dark-room" id="darkRoom">
+
+        <div class="dark-content">
+
+            <p class="room-small">SHHH... 🤫</p>
+
+            <h2>The room is dark...</h2>
+
+            <p>Turn on the lights ✨</p>
+
+            <button type="button" class="lights-btn" id="lightsBtn">
+                TURN ON THE LIGHTS 💡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================================= -->
+    <!-- BIRTHDAY ROOM -->
+    <!-- ================================================= -->
+
+    <section class="page birthday-room" id="birthdayRoom">
+
+        <!-- Fairy Lights -->
+
+        <div class="fairy-lights">
+
+            <span>💡</span>
+            <span>💡</span>
+            <span>💡</span>
+            <span>💡</span>
+            <span>💡</span>
+            <span>💡</span>
+            <span>💡</span>
+            <span>💡</span>
+            <span>💡</span>
+            <span>💡</span>
+
+        </div>
+
+
+        <!-- Birthday Banner -->
+
+        <div class="birthday-decor">
+
+            <div class="birthday-banner">
+
+                HAPPY BIRTHDAY
+
+                <div class="banner-line">
+                    THANGOO ❤️
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Balloons -->
+
+        <div class="flying-balloons">
+
+            <div class="balloon">🎈</div>
+            <div class="balloon">🎈</div>
+            <div class="balloon">🎈</div>
+            <div class="balloon">🎈</div>
+            <div class="balloon">🎈</div>
+            <div class="balloon">🎈</div>
+            <div class="balloon">🎈</div>
+            <div class="balloon">🎈</div>
+
+        </div>
+
+
+        <!-- Hearts -->
+
+        <div class="floating-hearts">
+
+            <span>❤️</span>
+            <span>❤️</span>
+            <span>❤️</span>
+            <span>❤️</span>
+            <span>❤️</span>
+            <span>❤️</span>
+            <span>❤️</span>
+            <span>❤️</span>
+            <span>❤️</span>
+            <span>❤️</span>
+
+        </div>
+
+
+        <!-- Cake -->
+
+        <div class="cake-area">
+
+            <div class="cake" id="cake">
+
+                <div class="candle">
+
+                    <div class="flame" id="flame">
+                        🔥
+                    </div>
+
+                </div>
+
+                <div class="cake-top">
+                    🎂
+                </div>
+
+                <div class="cake-body">
+                    HAPPY BIRTHDAY THANGOO ❤️
+                </div>
+
+            </div>
+
+            <p class="cake-hint">
+                Tap the cake 🎂
+            </p>
+
+            <p class="cake-message" id="cakeMessage"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================================= -->
+    <!-- WISH PAGE -->
+    <!-- ================================================= -->
+
+    <section class="page wishes-section" id="wishesSection">
+
+        <div class="wish-card">
+
+            <div class="wish-icon">💌</div>
+
+            <h2>A Little Birthday Wish ❤️</h2>
+
+            <p>
+                Thangoo, may your birthday be filled
+                with happiness, love and beautiful moments. ✨
+            </p>
+
+            <p>
+                You deserve all the smiles in the world. ❤️
+            </p>
+
+            <button type="button" class="wish-btn" id="wishBtn">
+                OPEN MY WISH 💌
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================================= -->
+    <!-- LETTER -->
+    <!-- ================================================= -->
+
+    <section class="page letter-section" id="letterSection">
+
+        <div class="letter-card">
+
+            <div class="letter-icon">💌</div>
+
+            <h2>For My Thangoo ❤️</h2>
+
+            <p>Dear Thangoo,</p>
+
+            <p>
+                On this special day, I just want you to know
+                how precious you are to me. ❤️
+            </p>
+
+            <p>
+                You make ordinary moments feel special,
+                and I hope this birthday brings you
+                all the happiness you deserve. ✨
+            </p>
+
+            <p>
+                Keep smiling, keep shining,
+                and always remember that you are very special. 💛
+            </p>
+
+            <p class="letter-love">
+                With lots of love,<br>
+                Your Person ❤️
+            </p>
+
+            <button type="button" class="final-btn" id="finalBtn">
+                OPEN THE SURPRISE 🎁
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================================================= -->
+    <!-- FINAL SURPRISE -->
+    <!-- ================================================= -->
+
+    <section class="page final-section" id="finalSection">
+
+
+        <!-- FIRST FINAL SCREEN -->
+
+        <div class="final-card" id="finalCard">
+
+            <div class="final-hearts">
+                ❤️ 💛 ❤️
+            </div>
+
+            <p class="final-small">
+                One Last Surprise... 👀
+            </p>
+
+            <h1>
+                Ready Thangoo? 🎉
+            </h1>
+
+            <p>
+                I saved one last little surprise
+                just for you... ❤️
+            </p>
+
+            <button
+                type="button"
+                class="open-surprise-btn"
+                id="openSurpriseBtn">
+
+                OPEN MY SURPRISE 💖
+
+            </button>
+
+        </div>
+
+
+        <!-- LOVE ANIMATION -->
+
+        <div class="love-animation" id="loveAnimation">
+
+            <div class="heart-container">
+
+                <div class="big-heart">
+                    ❤️
+                </div>
+
+                <div class="heart heart1">❤️</div>
+                <div class="heart heart2">💗</div>
+                <div class="heart heart3">💖</div>
+                <div class="heart heart4">💕</div>
+                <div class="heart heart5">❤️</div>
+
+            </div>
+
+            <h2>
+                Made With Love ❤️
+            </h2>
+
+        </div>
+
+
+        <!-- ================================================= -->
+        <!-- FOUR PHOTOS -->
+        <!-- ================================================= -->
+
+        <div class="photos-section" id="photosSection">
+
+            <h2>
+                Our Little Memories ❤️
+            </h2>
+
+            <p class="photo-instruction">
+                Tap each photo to open the memory 💕
+            </p>
+
+
+            <div class="photo-grid">
+
+
+                <!-- PHOTO 1 -->
+
+                <div
+                    class="memory-card"
+                    data-caption="Every moment with you is a memory I want to keep forever. ❤️">
+
+                    <div class="memory-inner">
+
+                        <div class="memory-front">
+
+                            <img
+                                src="photo1.jpg"
+                                alt="Memory 1">
+
+                            <div class="photo-label">
+                                TAP ME ❤️
+                            </div>
+
+                        </div>
+
+                        <div class="memory-back">
+
+                            <div class="back-heart">
+                                ❤️
+                            </div>
+
+                            <p>
+                                Every moment with you is a memory I want to keep forever. ❤️
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PHOTO 2 -->
+
+                <div
+                    class="memory-card"
+                    data-caption="Your smile has a special place in my heart. 💛">
+
+                    <div class="memory-inner">
+
+                        <div class="memory-front">
+
+                            <img
+                                src="photo2.jpg"
+                                alt="Memory 2">
+
+                            <div class="photo-label">
+                                TAP ME ❤️
+                            </div>
+
+                        </div>
+
+                        <div class="memory-back">
+
+                            <div class="back-heart">
+                                💛
+                            </div>
+
+                            <p>
+                                Your smile has a special place in my heart. 💛
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PHOTO 3 -->
+
+                <div
+                    class="memory-card"
+                    data-caption="No matter where life takes us, these moments will always mean something to me. ✨">
+
+                    <div class="memory-inner">
+
+                        <div class="memory-front">
+
+                            <img
+                                src="photo3.jpg"
+                                alt="Memory 3">
+
+                            <div class="photo-label">
+                                TAP ME ❤️
+                            </div>
+
+                        </div>
+
+                        <div class="memory-back">
+
+                            <div class="back-heart">
+                                ✨
+                            </div>
+
+                            <p>
+                                No matter where life takes us,
+                                these moments will always mean something to me. ✨
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PHOTO 4 -->
+
+                <div
+                    class="memory-card"
+                    data-caption="If I could choose again, I would still choose this beautiful bond with you. ❤️">
+
+                    <div class="memory-inner">
+
+                        <div class="memory-front">
+
+                            <img
+                                src="photo4.jpg"
+                                alt="Memory 4">
+
+                            <div class="photo-label">
+                                TAP ME ❤️
+                            </div>
+
+                        </div>
+
+                        <div class="memory-back">
+
+                            <div class="back-heart">
+                                ❤️
+                            </div>
+
+                            <p>
+                                If I could choose again,
+                                I would still choose this beautiful bond with you. ❤️
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- LOVE LETTER BUTTON -->
+
+            <button
+                type="button"
+                class="love-letter-btn"
+                id="loveLetterBtn">
+
+                OPEN ONE LAST LETTER 💌
+
+            </button>
+
+            <p class="photo-counter" id="photoCounter">
+                0 / 4 memories opened ❤️
+            </p>
+
+        </div>
+
+
+        <!-- ================================================= -->
+        <!-- LAST LOVE LETTER -->
+        <!-- ================================================= -->
+
+        <div class="last-letter" id="lastLetter">
+
+            <div class="last-letter-card">
+
+                <div class="letter-big-heart">
+                    ❤️
+                </div>
+
+                <p class="last-letter-small">
+                    A Letter Just For You...
+                </p>
+
+                <h1>
+                    Dear Thangoo ❤️
+                </h1>
+
+                <p>
+                    If you are reading this,
+                    you have reached the very last part
+                    of my little surprise.
+                </p>
+
+                <p>
+                    I just wanted to create something
+                    that makes you smile and reminds you
+                    how special you are to me.
+                </p>
+
+                <p>
+                    Thank you for being such a beautiful
+                    part of my life. Every memory,
+                    every smile and every little moment
+                    means more than you know. ❤️
+                </p>
+
+                <p>
+                    I hope this new year of your life
+                    brings you endless happiness,
+                    beautiful memories and everything
+                    your heart wishes for.
+                </p>
+
+                <p class="final-love-text">
+                    Happy Birthday, Thangoo. 🎂❤️
+                    <br><br>
+                    Always keep smiling.
+                    <br>
+                    You deserve the whole world. 💛
+                </p>
+
+                <div class="heart-ending">
+                    ❤️ 💛 ❤️
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
